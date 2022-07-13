@@ -19,3 +19,20 @@ int main(int argc, char** argv)
 
 ```
 
+Modified 
+
+```
+int main(int argc, char** argv)
+{
+    
+    glutInit(&argc, argv);
+    
+    glutInitWindowSize(800, 600);
+    glutInitWindowPosition(100,150);
+
+    glutCreateWindow("Haleon");
+    glutDisplayFunc(display);
+    glutMainLoop();
+}
+```
+
