@@ -19,9 +19,11 @@ int main(int argc, char** argv)
 
 ```
 
-Modified 
+* Modified 
 
 ```
+
+
 int main(int argc, char** argv)
 {
     
@@ -34,5 +36,7 @@ int main(int argc, char** argv)
     glutDisplayFunc(display);
     glutMainLoop();
 }
+
+
 ```
 
