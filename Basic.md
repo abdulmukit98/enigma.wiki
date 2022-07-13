@@ -1,3 +1,4 @@
+```
 #include<windows.h>
 #include<GL/glut.h>
 
@@ -15,4 +16,6 @@ int main(int argc, char** argv)
     glutDisplayFunc(display);
     glutMainLoop();
 }
+
+```
 
