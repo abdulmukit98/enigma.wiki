@@ -3,6 +3,8 @@ Welcome to the graphics wiki!
 ### Color Code
 
 ```
+
+
     glColor3f(0.0, 0.0, 0.0);          black 
     glColor3f(1.0, 0.0, 0.0);           red 
     glColor3f(0.0, 1.0, 0.0);           green 
